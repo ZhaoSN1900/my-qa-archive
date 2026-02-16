@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "我的提问箱"
+  description: "2021-2026问答整理"
+  navbar:
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: archive.qmd
+        text: 问答全集
+
+format:
+  html:
+    theme: cosmo  # 这个主题非常学术且清爽
+    toc: true      # 自动生成右侧目录
+    number-sections: false
+    code-copy: true

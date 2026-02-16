@@ -1,0 +1,14 @@
+---
+title: "问答全集"
+listing:
+  contents: archive      # 核心：告诉 Quarto 扫描 archive 这个子文件夹
+  sort: "date desc"      # 排序：按日期倒序（最新的在前）
+  type: table            # 样式：展示成一个干净的表格
+  fields: [date, title]  # 字段：只显示日期和标题
+  page-size: 20          # 分页：每页显示 20 条，不然 500 条太长了
+  filter-ui: true        # 搜索框：允许你在网页上直接搜索标题关键词
+---
+
+这里是所有的提问记录。你可以利用上方的搜索框快速查找特定话题。
+
+---
